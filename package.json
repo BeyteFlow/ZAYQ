@@ -27,9 +27,9 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.39.1",
-    "@types/node": "^26.6.5",
-    "@types/react": "^19.3.0",
-    "@types/react-dom": "^19.2.3",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^5.1.4",
     "eslint": "^10.0.0",
     "eslint-plugin-react-hooks": "7.1.0-canary-47d1ad14-20260216",
